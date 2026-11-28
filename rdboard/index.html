@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/apps.css"><title>R/D Board — return against drawdown, ranked, for iPhone</title><meta name="description" content="R/D Board ranks every Nasdaq-100 stock by its return divided by its worst drop over the last one to four months. One sortable table, no account.">
+<style>
+.hero{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:start}
+.shot{width:100%;max-width:300px;height:auto;border-radius:28px;border:1px solid var(--panel2);display:block}
+.shot-cap{color:var(--muted);font-size:.85rem;margin:8px 0 0;max-width:300px}
+.ex{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ex th,.ex td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--panel2)}
+.ex th{color:#93C5FD;font-size:.85rem;font-weight:600}
+.ex th:first-child,.ex td:first-child{text-align:left}
+.ex tr:last-child td{border-bottom:0}
+.hi{color:var(--green);font-weight:700}.lo{color:var(--accent);font-weight:700}
+@media(max-width:700px){.hero{grid-template-columns:1fr;gap:24px}.shot,.shot-cap{margin-left:auto;margin-right:auto}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="brand" href="/">mcsio</a><ul><li><a href="/linealert/">LineAlert</a></li><li><a href="/rdboard/">R/D Board</a></li><li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy</a></li></ul></nav></div></header><main><div class="wrap">
+<div class="hero">
+<div>
+<span class="badge">R/D Board for iPhone</span>
+<h1>Return, divided by the worst drop.</h1>
+<p class="lede">R/D Board ranks every Nasdaq-100 stock by how much it gained against how far it fell on the way. One table, sorted by the smoothest ride.</p>
+<p><a class="btn" href="#">Coming to the App Store</a> &nbsp; <a class="btn secondary" href="/support/">Questions</a></p>
+<h2>How the number works</h2>
+<p>For each of the last 1, 2, 3 and 4 months, take the stock's return and divide it by its worst peak-to-trough drop inside that window.</p>
+<div class="card">
+<table class="ex">
+<tr><th>Stock</th><th>Return</th><th>Drop</th><th>R/D</th></tr>
+<tr><td>Steady climb</td><td>20%</td><td>(5%)</td><td class="hi">4.00</td></tr>
+<tr><td>Wild ride</td><td>20%</td><td>(20%)</td><td>1.00</td></tr>
+<tr><td>Mostly drop</td><td>4%</td><td>(16%)</td><td class="lo">0.25</td></tr>
+</table>
+</div>
+<p>The first two gained the same; the ride was very different. Green is 2 or higher, blue is below 0.5. No red anywhere, so it reads the same if you're colorblind.</p>
+</div>
+<div>
+<img class="shot" src="/rdboard/board.png" width="300" height="652" alt="R/D Board on iPhone: the Nasdaq-100 sorted by four-month R/D, with columns for close, return, drop and R/D.">
+<p class="shot-cap">The Nasdaq-100 over four months, best R/D first.</p>
+</div>
+</div>
+<h2>What it does</h2>
+<div class="grid">
+  <div class="card"><strong>Four windows</strong><p>1, 2, 3 and 4 months. One tap to switch, so you can see whether a name is smooth lately or has been smooth all along.</p></div>
+  <div class="card"><strong>Sort by any column</strong><p>Symbol, close, return, drop or R/D. Tap a header; tap again to reverse.</p></div>
+  <div class="card"><strong>Star the names you care about</strong><p>Swipe a row to star it, then filter the board to your stars.</p></div>
+  <div class="card"><strong>Alerts when a star changes</strong><p>Pro checks every close at 4:05pm ET and pushes when a starred name moves between high, middle and low.</p></div>
+</div>
+<h2>What it doesn't do</h2>
+<p>No accounts. No news. No trading. No intraday: it uses daily closes only. And it ranks the ride so far; it says nothing about what comes next.</p>
+<h2>Pricing</h2>
+<div class="card"><p><strong>Free:</strong> the Nasdaq-100 board with all four windows, sorting and stars.<br><strong>Pro, $3.99/month or $29.99/year:</strong> the S&amp;P 500 board (about 500 names), the AI stocks board (56 names), and push alerts on starred names.</p></div>
+<p>Also from mcsio: <a href="/linealert/">LineAlert</a>, which tells you the day a stock crosses its line. Privacy for this app is <a href="/rdboard/privacy/">here</a>.</p>
+<p class="muted"><small>R/D Board is a math tool, not investment advice. Prices are end-of-day and may be delayed or wrong.</small></p>
+</div></main><footer><div class="wrap">© 2026 mcsio · Simple apps for traders · <a href="/privacy/">Privacy</a> · <a href="/support/">Support</a><br><small>Nothing on this site or in our apps is investment advice. Market data may be delayed or wrong. Trade at your own risk.</small></div></footer></body></html>
